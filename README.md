@@ -22,7 +22,7 @@ New folders are added as each article is published.
 
 ## Principles
 
-Everything here follows the ETHICS framework I use for responsible AI in regulated environments: **E**xplainability, **T**raceability, **H**uman Override, **I**nclusivity, **C**ompliance by Design, **S**kills and Supervision.
+Everything here follows the ETHICS framework I use for responsible AI in regulated environments: **E**xplainability, **T**raceability, **H**uman Override, **I**nclusivity, **C**ontrols, **S**kills and Supervision.
 
 Nothing in this repository comes from, or describes, any employer's internal material. All content is written fresh from public sources.
 
